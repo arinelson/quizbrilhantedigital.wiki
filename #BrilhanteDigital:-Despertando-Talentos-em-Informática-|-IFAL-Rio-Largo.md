@@ -1,0 +1,21 @@
+# BrilhanteDigital: Despertando Talentos em Informática | IFAL Rio Largo
+
+**RESUMO:** Este projeto tem como objetivo disseminar o conhecimento de programação de computadores entre adolescentes da rede pública de ensino da cidade de Rio Largo, sendo executado por meio de oficinas de programação em uma escola. Todo o processo de aprendizagem do participantes será facilitado e acompanhado por meio de um ambiente de aprendizagem on-line. Este projeto atende a seguinte diretriz do edital: I. Contribuir para o desenvolvimento da sociedade, constituindo um vínculo que estabeleça troca de saberes, conhecimentos e experiências para a constante avaliação e vitalização da pesquisa e do ensino.
+
+**OBJETIVO E METAS:** O principal objetivo deste PROPEQ é a disseminação do conhecimento de programação entre os adolescentes da rede pública de educação da cidade de Rio Largo. Dentre os possíveis benefícios que o projeto trará para os participantes e a comunidade, podemos citar:
+* Aquisição de novos conhecimentos;
+* Aprendizagem de programação;
+* Despertar o interesse para o trabalho na área de tecnologia;
+* Aumentar o grau de familiaridade com o uso do computador;
+* Possibilidade dos participantes se tornarem multiplicadores de conhecimento para a comunidade.
+
+**JUSTIFICATIVA:** O projeto de pesquisa que originou esta ação extensionista PROPEQ é denominado “Criação de uma visualização computacional para o desempenho e nível de aprendizagem de estudantes”. O projeto de pesquisa foi aprovado no Edital 2016/2017 da PRPI/IFAL (finalizado no ano de 2017), tendo sido coordenado pela professora Priscylla Maria da Silva Sousa. A realização deste PROPEQ irá contribuir para o crescimento acadêmico e pessoal dos alunos envolvidos, visto que os mesmos terão a missão de compartilhar seus conhecimento adquiridos no curso técnico de informática para Internet com crianças da rede pública municipal e estadual. O projeto visa contribuir para a formação das crianças e adolescentes da cidade Rio Largo, fazendo com que os mesmos adquiram conhecimentos e habilidades de raciocínio lógico e lógica de programação, estimulando-os a utilizar a criatividade e observar problemas em busca de soluções.
+
+
+**FUNDAMENTAÇÃO TEÓRICA:** O projeto de pesquisa que originou esta ação extensionista PROPEQ é denominado “Criação de uma visualização computacional para o desempenho e nível de aprendizagem de estudantes”. O projeto de pesquisa foi aprovado no Edital 2016/2017 da PRPI/IFAL (finalizado no ano de 2017), tendo sido coordenado pela professora Priscylla Maria da Silva Sousa. A realização deste PROPEQ irá contribuir para o crescimento acadêmico e pessoal dos alunos envolvidos, visto que os mesmos terão a missão de compartilhar seus conhecimento adquiridos no curso técnico de informática para Internet com crianças da rede pública municipal e estadual. O projeto visa contribuir para a formação das crianças e adolescentes da cidade Rio Largo, fazendo com que os mesmos adquiram conhecimentos e habilidades de raciocínio lógico e lógica de programação, estimulando-os a utilizar a criatividade e observar problemas em busca de soluções.
+
+**METODOLOGIA:** O projeto será desenvolvido em duas etapas: 1. Divulgação do projeto nas escolas por meio de visitas as turmas para sensibilizar os adolescentes sobre a importância e utilidade de possuir conhecimentos de programação de computadores. Os alunos interessados irão preencher um formulário para posterior seleção. 2. Execução das oficinas de programação. Nessa etapa será realizado o planejamento e execução das oficinas de programação. Nas oficinas será utilizado o ambiente de aprendizagem desenvolvido na pesquisa que originou este PROPEQ.
+
+REFERÊNCIAS: _[1] Academia QEdu. Disponível em: . Acesso em 13 nov 2017. [2] INEP. Disponível em: . Acesso em 13 nov 2017._
+
+**RESULTADOS ESPERADOS:** Ao final do projeto espera-se que os participantes adquiram a habilidade de resolução de problemas e de programação, além de despertar neles o interesse para atuação profissional na área de informática.
